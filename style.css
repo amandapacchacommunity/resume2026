@@ -21,3 +21,9 @@
 .hero-demo:hover span{text-decoration:underline;text-underline-offset:4px}
 .project-row video{display:block;width:150px;aspect-ratio:16/10;object-fit:cover;object-position:50% 30%;background:#171b2e}
 @media(max-width:760px){.hero-demo{display:none}.project-row video{width:90px}}
+.role-demo{display:grid;grid-template-columns:auto 1fr;gap:clamp(20px,3vw,36px);align-items:center;margin:26px 0 22px;padding:clamp(18px,3vw,28px);background:var(--white);border:1px solid var(--line)}
+.role-demo-video video{display:block;width:clamp(180px,22vw,240px);aspect-ratio:814/1342;object-fit:cover;border-radius:20px;background:#171b2e;box-shadow:0 24px 50px -28px rgba(0,0,0,.65)}
+.role-demo figcaption h4{font-family:var(--serif);font-size:1.5rem;line-height:1.15;margin:4px 0 10px}
+.role-demo figcaption p:not(.project-type){color:var(--muted);margin:0 0 14px}
+.role-demo figcaption a{font-weight:700;text-underline-offset:4px}
+@media(max-width:760px){.role-demo{grid-template-columns:1fr;justify-items:start}.role-demo-video video{width:min(240px,70vw)}}
