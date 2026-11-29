@@ -3,10 +3,11 @@
 @media(max-width:760px){.wrap{width:min(100% - 28px,1160px)}.menu-button{display:block}.nav-links{display:none;position:absolute;top:77px;left:0;right:0;background:var(--paper);padding:20px;flex-direction:column;border-bottom:1px solid var(--line)}.nav-links.open{display:flex}.hero{min-height:auto;grid-template-columns:1fr;gap:60px;padding-block:90px 60px}.hero h1{font-size:clamp(3.2rem,16vw,5rem)}.proof-grid{grid-template-columns:1fr 1fr;gap:28px}.section{padding-block:75px}.section-heading{display:block}.section-heading h2{margin:8px 0 20px}.featured-grid,.split,.about-grid,.credentials,.contact-panel{grid-template-columns:1fr;gap:35px}.project-row{grid-template-columns:90px 1fr}.project-row img{width:90px}.project-row>span{display:none}.role{grid-template-columns:1fr;gap:8px}.footer-inner{flex-direction:column;gap:16px}.page-hero{padding-block:75px 45px}}
 
 /* Featured NearNext case study */
-.nearnext-feature{display:grid;grid-template-columns:minmax(220px,.72fr) minmax(0,1.55fr);gap:clamp(28px,5vw,64px);align-items:center;padding:clamp(28px,5vw,64px);margin-bottom:48px;background:var(--white);border:1px solid var(--line)}
+.nearnext-feature{display:grid;width:100%;min-width:0;grid-template-columns:minmax(220px,.72fr) minmax(0,1.55fr);gap:clamp(28px,5vw,64px);align-items:center;padding:clamp(28px,5vw,64px);margin-bottom:48px;background:var(--white);border:1px solid var(--line)}
 .nearnext-feature-visual{min-height:300px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:26px;padding:32px;background:var(--paper);text-align:center}
 .nearnext-feature-visual img{display:block;width:min(190px,75%);height:auto;object-fit:contain}
 .nearnext-feature-visual p{max-width:230px;margin:0;color:var(--muted);font-family:var(--serif);font-size:1.25rem;line-height:1.35}
+.nearnext-feature-visual,.nearnext-feature-copy{min-width:0}
 .nearnext-feature-copy h2{font-family:var(--serif);font-size:clamp(2rem,4vw,3.4rem);line-height:1.05;letter-spacing:-.04em;margin:8px 0 18px}
 .nearnext-feature-copy>p:not(.project-type):not(.nearnext-tools){color:var(--muted);max-width:720px}
 .nearnext-actions{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:26px}
