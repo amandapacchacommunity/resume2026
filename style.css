@@ -27,3 +27,12 @@
 .role-demo figcaption p:not(.project-type){color:var(--muted);margin:0 0 14px}
 .role-demo figcaption a{font-weight:700;text-underline-offset:4px}
 @media(max-width:760px){.role-demo{grid-template-columns:1fr;justify-items:start}.role-demo-video video{width:min(240px,70vw)}}
+
+/* Work page groups */
+.group-nav{display:flex;flex-wrap:wrap;gap:10px;padding-bottom:10px}
+.group-nav a{padding:8px 16px;border:1px solid var(--line);border-radius:999px;background:var(--white);text-decoration:none;font-size:.85rem;font-weight:600}
+.group-nav a:hover,.group-nav a:focus-visible{border-color:var(--ink);text-decoration:underline;text-underline-offset:4px}
+.work-group{scroll-margin-top:90px;padding-block:56px 20px}
+.work-group h2{margin:0 0 10px}
+.work-group h2 em{color:#c8287f;font-style:italic}
+.group-lede{color:var(--muted);max-width:640px;margin:0 0 26px}
