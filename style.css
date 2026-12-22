@@ -38,3 +38,16 @@
 .group-lede{color:var(--muted);max-width:640px;margin:0 0 26px}
 #services{scroll-margin-top:90px}
 .split h2 em,.closing h2 em{color:#c8287f;font-style:italic}
+/* Domain pages and field links (2026-12-22) */
+.data-note{font-size:.8rem;color:var(--forest);font-weight:600;margin-top:8px}
+.method-note{font-size:.85rem;color:var(--muted);margin-top:26px;max-width:760px}
+.more-link{margin-top:22px;font-weight:700}
+.project-row--text{grid-template-columns:1fr}
+.actions--center{justify-content:center}
+.other-fields{font-size:.9rem;margin-top:34px}.other-fields a{color:var(--forest);font-weight:600}
+.field-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin-top:26px}
+.field-list a{display:block;padding:18px 20px;background:var(--white);border:1px solid var(--line);text-decoration:none;font-weight:700}
+.field-list a:hover{border-color:var(--forest);color:var(--forest)}
+.field-list a span{display:block;font-weight:400;font-size:.85rem;color:var(--muted);margin-top:4px}
+.proof-grid--3{grid-template-columns:repeat(3,1fr)}
+@media(max-width:760px){.proof-grid--3{grid-template-columns:1fr}}

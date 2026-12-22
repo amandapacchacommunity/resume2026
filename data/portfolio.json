@@ -1,0 +1,564 @@
+{
+  "site": {
+    "base_url": "https://amandapacchacommunity.github.io/resume2026/",
+    "email": "pacchaamanda@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/amandapacchanewyork",
+    "github": "https://github.com/amandapacchacommunity",
+    "css_version": "20261222-domains"
+  },
+  "projects": {
+    "museum-compensation": {
+      "title": "Museum Compensation & Workforce Analytics",
+      "url": "https://amandapacchacommunity.github.io/museum-compensation-workforce-analytics/",
+      "image": "assets/museum-compensation.jpg",
+      "alt": "Museum compensation dashboard preview: who gets paid what on a $250M operating budget, with 52.4% of staff below the MIT living wage",
+      "type": "Compensation · Workforce analytics",
+      "summary": "What keeps 850 museum staff, and where pay investment does the most good. The dashboard compares retention by role and tenure, pay structure and market benchmarks, and prices a living wage for every role.",
+      "data": "Synthetic data: a simulated 850-employee workforce. No real employee data is used."
+    },
+    "chicago-workforce": {
+      "title": "How a City Workforce Changes Over Time: Chicago",
+      "url": "https://amandapacchacommunity.github.io/advancement-portfolio-analytics-suite/",
+      "image": "assets/workforce-change.jpg",
+      "alt": "Workforce change study preview: How a City Workforce Changes Over Time: Chicago, with layered paper bands above a plain-language introduction",
+      "type": "Workforce trends · Classification and pay",
+      "summary": "How a large city's workforce grows and shifts. It shows where new public health and technology roles opened around 2020–2022, and how titles and pay evolve.",
+      "data": "Built only from public records."
+    },
+    "erm-dashboard": {
+      "title": "Higher Education Risk & Control Dashboard",
+      "url": "https://amandapacchacommunity.github.io/higher-education-erm-dashboard/",
+      "image": "assets/erm-dashboard-poster.jpg",
+      "video": "assets/erm-dashboard-demo.mp4",
+      "alt": "Higher education risk and control dashboard preview",
+      "type": "Enterprise risk · Higher education",
+      "summary": "Sixteen risks across eight university departments, scored so leaders can see where a small fix protects the most. Hover any risk for its full story, or any term for a plain definition.",
+      "data": "Synthetic, portfolio-safe data."
+    },
+    "compliance-workflow": {
+      "title": "Compliance Operations Workflow Model",
+      "url": "https://amandapacchacommunity.github.io/compliance-operations-workflow-model/",
+      "image": "assets/compliance-workflow.jpg",
+      "alt": "Compliance workflow preview: six colored ribbons tracing a case from report received through intake, evidence review, evaluation factors, findings, recommendation, and follow-up to resolution",
+      "type": "Compliance · Process design",
+      "summary": "How a campus report moves from first contact to follow-up, designed so nothing stalls. Each of the 22 steps has an owner and a deadline. A searchable library holds 294 federal requirements.",
+      "data": "Synthetic data."
+    },
+    "mission-dashboard": {
+      "title": "Mission-Aligned Executive Dashboard",
+      "url": "https://amandapacchacommunity.github.io/mission-aligned-executive-dashboard/?v=2",
+      "image": "assets/mission-risk.jpg",
+      "alt": "Mission-aligned risk dashboard preview: contractor spending is the fastest-growing cost, up 21% since FY2021, with scenario sliders and a likelihood-by-impact risk field",
+      "type": "Scenario planning · Executive briefing",
+      "summary": "A planning briefing for a small private college. Six sliders test next year's contractor, workers' compensation and labor costs, and show where savings ease the risk profile. Includes six-year cost trends and a contract calendar.",
+      "data": "Synthetic data, for demonstration."
+    },
+    "cec-tracker": {
+      "title": "CEC District 2 Resolution Tracker",
+      "url": "https://amandapacchacommunity.github.io/cecd2-tracker/",
+      "image": "assets/cecd2-tracker.jpg",
+      "alt": "CEC District 2 Resolution Tracker preview: a city skyline above a countdown to the next council meeting and 33 resolutions tracked, 26 passed, 7 failed",
+      "type": "Governance records · Public data",
+      "summary": "An independent public record of 33 resolutions from Manhattan's District 2 Community Education Council, 2025–2027, with plain-English summaries, full votes and trend charts across the term.",
+      "data": "Public records: council minutes and NYC Open Data. Not an official record of the council."
+    },
+    "donor-retention": {
+      "title": "Portfolio and Donor Retention Analysis",
+      "url": "https://amandapacchacommunity.github.io/advancement-donor-retention-analytics/",
+      "image": "assets/advancement-donor-retention.jpg",
+      "alt": "Donor retention analysis preview: $2.13M in FY2025 revenue unclaimed or at risk",
+      "type": "Donor retention · Cohort analysis",
+      "summary": "How a $5M nonprofit can win donors back after the pandemic. Retention cohorts, gift-officer coverage and matching gifts point to $2.13M in revenue it can still reach.",
+      "data": "All data synthetic; the organization is fictional."
+    },
+    "credit-risk": {
+      "title": "Advancement Credit Risk Dashboard",
+      "url": "https://amandapacchacommunity.github.io/advancement-credit-risk-dashboard/",
+      "image": "assets/credit-risk.jpg",
+      "alt": "Advancement credit risk dashboard preview: $133,100 in open pledges across 11 records, with a risk-versus-exposure chart",
+      "type": "Pledge stewardship · Risk",
+      "summary": "Where $133K in open pledges can be secured with the right outreach. Charts show which records to contact first, how retention shifts with risk, and how donors, households and foundations connect.",
+      "data": "Synthetic data for demonstration."
+    },
+    "museum-reach": {
+      "title": "Museum Reach by ZIP Code",
+      "url": "https://amandapacchacommunity.github.io/urban-education-mobility-analytics/dashboard/",
+      "image": "assets/museum-reach.jpg",
+      "alt": "Museum reach dashboard preview: Chicago's least-reached neighborhoods send families at 67% of the citywide rate",
+      "type": "Audience analytics · Geospatial",
+      "summary": "Where three Chicago museums can grow their family audience: visits per 1,000 families across 34 ZIP codes, with outreach routes covering the 11 ZIP codes with the most room to grow.",
+      "data": "Synthetic visit data; ZIP codes and neighborhoods are real."
+    },
+    "student-housing": {
+      "title": "Chicago Student Housing Trends",
+      "url": "https://amandapacchacommunity.github.io/student-move-dashboard/",
+      "image": "assets/student-housing-poster-v2.jpg",
+      "video": "assets/student-housing-demo-v2.mp4",
+      "alt": "Chicago student housing trends preview",
+      "type": "Institutional analytics · Geospatial",
+      "summary": "Where students chose to live after campus housing: 11,374 moves across 23 Chicago neighborhoods, 2013–2017, with rent and transit for the top choices.",
+      "data": "Simulated moves."
+    },
+    "community-board": {
+      "title": "Community Opportunity Intelligence Board",
+      "url": "https://amandapacchacommunityproject2.streamlit.app/",
+      "image": "assets/community-opportunity-app.png",
+      "alt": "Community Opportunity Intelligence Board preview",
+      "type": "Decision support · Streamlit app",
+      "summary": "A live Python app that turns community data into planning signals. A 5×5 matrix ranks each idea by impact and readiness, with category views and an opportunity register that can be exported.",
+      "data": "Simulated community data."
+    },
+    "nearnext": {
+      "title": "NearNext: Client Scheduling & Route Planning",
+      "url": "https://nearnext-client-routing-demo.streamlit.app/?demo=1",
+      "image": "assets/nearnext-demo-poster.jpg",
+      "alt": "NearNext demo route preview",
+      "type": "AI-assisted product development",
+      "summary": "A scheduling and route-planning application developed from a real operational need in independent client work: live mapping, street-grid walking times and checks for where a new appointment could fit. I defined the requirements and design direction, and guided its AI-assisted development through testing and deployment.",
+      "data": "The public demo uses 12 fictional appointments. No client information is shown."
+    },
+    "pahq": {
+      "title": "Personal Automation HQ",
+      "type": "AI-assisted workflow automation",
+      "summary": "Conceived and set the product direction for Personal Automation HQ, an independent, AI-assisted workflow management and automation project: gathered requirements, set priorities, and established privacy, governance and human-approval controls.",
+      "data": "Private project: no public demo. Source code and data remain confidential."
+    }
+  },
+  "domains": [
+    {
+      "slug": "compensation",
+      "name": "Compensation & Workforce Analytics",
+      "title": "Compensation & Workforce Analytics | Amanda Paccha",
+      "description": "Amanda Paccha, compensation and workforce analyst: market pricing, job evaluation, merit and budget modeling and pay compliance at The Metropolitan Museum of Art and the City of Chicago.",
+      "image": "assets/museum-compensation.jpg",
+      "image_alt": "Museum compensation and workforce analytics dashboard",
+      "h1": "Compensation and workforce analysis, <em>from museums to city government.</em>",
+      "lede": "I am a compensation and workforce analyst with experience at The Metropolitan Museum of Art and the City of Chicago's Department of Human Resources. My work has included market pricing, job evaluation, merit and budget modeling, and pay compliance.",
+      "stats": [
+        [
+          "7",
+          "compensation surveys used and analyzed"
+        ],
+        [
+          "17",
+          "departments guided through Workday compensation decisions"
+        ],
+        [
+          "2",
+          "rounds of Workday merit-cycle testing"
+        ],
+        [
+          "850",
+          "employees in a synthetic workforce model"
+        ]
+      ],
+      "experience": [
+        {
+          "time": "Jan 2023 – Nov 2023",
+          "org": "The Metropolitan Museum of Art",
+          "title": "Compensation Analyst",
+          "bullets": [
+            "Built salary and budget models and completed two major rounds of Workday sandbox testing for the annual merit and mass-promotion cycle, validating eligibility, budget and letter logic with HRIS, Payroll and Technology before production.",
+            "Benchmarked roles against WTW, Mercer, Korn Ferry and Croner survey data to assess market competitiveness.",
+            "Guided department chairs and managers across about 17 departments through Workday compensation decisions, explaining proposed increases and their budget effects.",
+            "Conducted monthly minimum-wage audits and new-hire wage reviews against local, state and federal requirements."
+          ]
+        },
+        {
+          "time": "Mar 2022 – Oct 2022",
+          "org": "City of Chicago, Department of Human Resources",
+          "title": "Associate Classification and Compensation Analyst",
+          "bullets": [
+            "Applied point-factor and factor-comparison job evaluation to classify new, encumbered and vacant positions, and wrote job descriptions for class titles in the City's Classification and Pay Plan.",
+            "Analyzed union and nonunion pay grades, reviewed FLSA exemption considerations and benchmarked against comparable municipalities to support classification recommendations.",
+            "Rebuilt the team's flawed Excel classification tool by fixing lookup and calculation errors, removing obsolete steps and adding conditional fields. Other analysts adopted the streamlined template."
+          ]
+        },
+        {
+          "time": "May 2016 – May 2017",
+          "org": "The Art Institute of Chicago",
+          "title": "Special Projects Assistant, Human Resources",
+          "bullets": [
+            "Administered FMLA, ADA accommodation, disability and parental leave, tracking accommodation dates and follow-up."
+          ]
+        }
+      ],
+      "capabilities": [
+        [
+          "Market pricing",
+          "Survey benchmarking and salary-range recommendations that weigh internal equity, compression and budget."
+        ],
+        [
+          "Job evaluation",
+          "Point-factor classification, job audits and evidence-based memoranda."
+        ],
+        [
+          "Merit and budget modeling",
+          "Reusable Excel and Power Query models for merit cycles and compensation budgets."
+        ],
+        [
+          "Pay compliance",
+          "Minimum-wage audits, new-hire wage reviews and FLSA considerations."
+        ],
+        [
+          "Workday compensation",
+          "Sandbox testing and manager support through annual cycles."
+        ]
+      ],
+      "projects": [
+        "museum-compensation",
+        "chicago-workforce"
+      ],
+      "projects_heading": "Selected <em>projects.</em>",
+      "close": "I would welcome a conversation about compensation and workforce analytics."
+    },
+    {
+      "slug": "risk-governance",
+      "name": "Enterprise Risk & Governance",
+      "title": "Enterprise Risk & Governance | Amanda Paccha",
+      "description": "Amanda Paccha: enterprise risk, Clery Act compliance and policy governance in higher education, with a Master of Jurisprudence in Compliance & Enterprise Risk Management.",
+      "image": "assets/erm-dashboard-poster.jpg",
+      "image_alt": "Higher education risk and control dashboard",
+      "h1": "Enterprise risk, compliance <em>and policy governance.</em>",
+      "lede": "At Pratt Institute, I designed the institution's first enterprise risk matrix and led its Clery Act compliance program. A Master of Jurisprudence in Compliance & Enterprise Risk Management from Loyola University Chicago School of Law grounds that work.",
+      "stats": [
+        [
+          "30",
+          "days to Pratt's first enterprise risk matrix"
+        ],
+        [
+          "50+",
+          "institutional risks ranked and mapped"
+        ],
+        [
+          "83",
+          "policies reviewed"
+        ]
+      ],
+      "experience": [
+        {
+          "time": "Sep 2024 – Oct 2025",
+          "org": "Pratt Institute",
+          "title": "Risk Management Associate / Clery Coordinator",
+          "bullets": [
+            "Designed Pratt Institute's first enterprise risk matrix within 30 days of joining a newly formed Risk function, building a 1–5 impact-and-probability methodology with leadership to rank 50+ institutional risks by type, domain, owner and treatment; materials were used by the Vice President in Cabinet-level discussions.",
+            "Reviewed 83 institutional and departmental policies, resolving about 20–25 ownership questions and supporting roughly 10 substantive revisions to improve policy accountability.",
+            "Led Pratt's Clery Act compliance program, classifying incidents against Clery geography and crime definitions and coordinating about 150 Campus Security Authorities to deliver the Annual Security Report to roughly 10,000 stakeholders.",
+            "Prepared one to two executive risk-reporting packages a month for the Vice President's Cabinet-level discussions, translating complex regulatory and operational information into decision-ready briefings.",
+            "Monitored regulatory developments across Title IX, Clery, privacy and artificial intelligence, assessed institutional implications, and communicated findings through written updates and direct discussions."
+          ]
+        },
+        {
+          "time": "Mar 2024 – Aug 2024",
+          "org": "Maryknoll",
+          "title": "Advancement Manager",
+          "bullets": [
+            "Authored Maryknoll's first CRM governance guide, setting data standards for Raiser's Edge records, and secured approval from the Executive Director and Director of Finance."
+          ]
+        },
+        {
+          "time": "May 2016 – May 2017",
+          "org": "The Art Institute of Chicago",
+          "title": "Special Projects Assistant, Human Resources",
+          "bullets": [
+            "Tracked required Title IX and OSHA training completion, escalated overdue requirements to managers and directors, and reported compliance status and patterns to the CHRO."
+          ]
+        }
+      ],
+      "capabilities": [
+        [
+          "Enterprise risk assessment",
+          "Risk matrices, impact-and-probability scoring, ownership and treatment plans."
+        ],
+        [
+          "Policy governance",
+          "Policy review, ownership and accountability across institutional offices."
+        ],
+        [
+          "Regulatory compliance",
+          "Clery Act program management and Title IX, privacy and AI regulatory monitoring."
+        ],
+        [
+          "Executive risk reporting",
+          "Monthly briefing packages for Cabinet-level discussions."
+        ],
+        [
+          "Data governance",
+          "CRM data standards and multi-source data-integrity procedures."
+        ]
+      ],
+      "projects": [
+        "erm-dashboard",
+        "compliance-workflow",
+        "mission-dashboard",
+        "cec-tracker"
+      ],
+      "projects_heading": "Selected <em>projects.</em>",
+      "education": [
+        [
+          "Master of Jurisprudence (MJ)",
+          "Compliance & Enterprise Risk Management, Loyola University Chicago School of Law, 2021"
+        ],
+        [
+          "Compliance certificate",
+          "Loyola University Chicago, 2021"
+        ]
+      ],
+      "close": "I would welcome a conversation about enterprise risk, compliance and governance."
+    },
+    {
+      "slug": "advancement",
+      "name": "Advancement & Institutional Analytics",
+      "title": "Advancement & Institutional Analytics | Amanda Paccha",
+      "description": "Amanda Paccha: advancement and institutional analytics at Maryknoll and The Art Institute of Chicago, including donor intelligence, fundraising dashboards, geospatial analysis and CRM data standards.",
+      "image": "assets/advancement-donor-retention.jpg",
+      "image_alt": "Portfolio and donor retention analysis dashboard",
+      "h1": "Advancement analytics for <em>cultural and mission-driven institutions.</em>",
+      "lede": "I have supported advancement at Maryknoll and The Art Institute of Chicago, from donor intelligence and fundraising dashboards to gift processing and CRM data standards.",
+      "stats": [
+        [
+          "200",
+          "donor households mapped"
+        ],
+        [
+          "25",
+          "executive donor-intelligence reports"
+        ],
+        [
+          "7+",
+          "gift channels reconciled with Finance"
+        ]
+      ],
+      "experience": [
+        {
+          "time": "Mar 2024 – Aug 2024",
+          "org": "Maryknoll",
+          "title": "Advancement Manager",
+          "bullets": [
+            "Built a reusable geospatial model of about 200 donor households in one afternoon using Tableau, Power BI and Google Maps; leadership used it to drop Washington, D.C. from the travel plan in favor of stronger major-gift markets.",
+            "Produced 25 executive donor-intelligence reports for major-donor meetings and travel, integrating giving history, wealth indicators and philanthropic affiliations, and briefed the Executive Director on strategy for each.",
+            "Built midyear and annual fundraising dashboards tracking dollars, retention, gift size, geography, major gifts and year-over-year trends for leadership.",
+            "Built saved queries and report templates that cut weekly gift reporting to about 20 minutes and monthly year-over-year drafts to about 40 minutes.",
+            "Supervised reconciliation of gifts across seven-plus channels, including Raiser's Edge, Give Lively and GoFundMe, with Finance, resolving discrepancies that arose about every two weeks."
+          ]
+        },
+        {
+          "time": "Mar 2020 – Jan 2022",
+          "org": "The Art Institute of Chicago",
+          "title": "Advancement Operations Coordinator",
+          "bullets": [
+            "Processed corporate gift and pledge records from $1K to $10 million with the advancement director and data-integrity team, keeping records accurate and compliant.",
+            "Processed and reconciled corporate matching gifts and maintained donor, pledge and campaign coding in Raiser's Edge, supporting audit-related information requests."
+          ]
+        },
+        {
+          "time": "Mar 2015 – Apr 2016",
+          "org": "The Art Institute of Chicago",
+          "title": "Temporary Office / Special Projects Assignments",
+          "bullets": [
+            "Designed a geo-point heat map from several internal data sets for Residence Life publications."
+          ]
+        }
+      ],
+      "capabilities": [
+        [
+          "Donor intelligence",
+          "Prospect research and briefings for major-donor meetings and travel."
+        ],
+        [
+          "Fundraising reporting",
+          "Dashboards and reusable queries for retention, gift size and year-over-year trends."
+        ],
+        [
+          "Geospatial analysis",
+          "Donor and audience mapping with Tableau, Power BI and Google Maps."
+        ],
+        [
+          "CRM data integrity",
+          "Raiser's Edge data standards, record cleanup and gift reconciliation across seven-plus channels."
+        ]
+      ],
+      "projects": [
+        "donor-retention",
+        "credit-risk",
+        "museum-reach",
+        "student-housing"
+      ],
+      "projects_heading": "Selected <em>projects.</em>",
+      "close": "I would welcome a conversation about advancement and institutional analytics."
+    },
+    {
+      "slug": "operations",
+      "name": "Operations & Decision Support",
+      "title": "Operations & Decision Support | Amanda Paccha",
+      "description": "Amanda Paccha: operations and data analysis in cultural and academic institutions, including executive dashboards, reporting automation and documented, reusable processes.",
+      "image": "assets/mission-risk.jpg",
+      "image_alt": "Mission-aligned executive dashboard",
+      "h1": "Reliable reporting <em>and practical process improvement.</em>",
+      "lede": "Across cultural and academic institutions, I have built executive dashboards, streamlined recurring reporting and documented the processes behind the numbers so teams can rely on them.",
+      "stats": [
+        [
+          "1–2",
+          "executive reporting packages a month"
+        ],
+        [
+          "8–10",
+          "procedures modernized and adopted"
+        ],
+        [
+          "200+",
+          "campus events coordinated a year"
+        ]
+      ],
+      "experience": [
+        {
+          "time": "Sep 2024 – Oct 2025",
+          "org": "Pratt Institute",
+          "title": "Risk Management Associate / Clery Coordinator",
+          "bullets": [
+            "Built executive risk and compliance dashboards end to end, reconciling data from Public Safety, HR, Student Affairs, contractors, NYPD precincts and federal sources to catch discrepancies before regulatory reporting.",
+            "Prepared one to two executive risk-reporting packages a month for the Vice President's Cabinet-level discussions, translating complex regulatory and operational information into decision-ready briefings.",
+            "Coordinated logistics for 200+ campus events a year with Communications, Facilities, IT, Public Safety and outside vendors."
+          ]
+        },
+        {
+          "time": "Mar 2024 – Aug 2024",
+          "org": "Maryknoll",
+          "title": "Advancement Manager",
+          "bullets": [
+            "Built saved queries and report templates that cut weekly gift reporting to about 20 minutes and monthly year-over-year drafts to about 40 minutes.",
+            "Replaced decade-old documentation with 8–10 modernized procedures, including gift-processing guides and a multi-source data-integrity SOP, and trained each coordinator to use them."
+          ]
+        },
+        {
+          "time": "Mar 2022 – Oct 2022",
+          "org": "City of Chicago, Department of Human Resources",
+          "title": "Associate Classification and Compensation Analyst",
+          "bullets": [
+            "Rebuilt the team's flawed Excel classification tool by fixing lookup and calculation errors, removing obsolete steps and adding conditional fields. Other analysts adopted the streamlined template."
+          ]
+        },
+        {
+          "time": "May 2017 – Mar 2020",
+          "org": "School of the Art Institute of Chicago",
+          "title": "Academic Operations Assistant",
+          "bullets": [
+            "Ran day-to-day operations for SAIC's Low-Residency MFA program, managing a $5,000 operating budget and hiring, training and supervising four student workers."
+          ]
+        },
+        {
+          "time": "Jul 2026 – Present",
+          "org": "Independent Contractor",
+          "title": "Private Client Operations",
+          "bullets": [
+            "Built Excel trackers for scheduling, billing and payments for a private client, reconciling invoices and resolving discrepancies directly."
+          ]
+        }
+      ],
+      "capabilities": [
+        [
+          "Executive dashboards",
+          "Reporting that reconciles several sources before it reaches leadership."
+        ],
+        [
+          "Reporting automation",
+          "Saved queries, Power Query models and templates that shorten recurring work."
+        ],
+        [
+          "Process documentation",
+          "Procedures, SOPs and workflow charts that teams adopt."
+        ],
+        [
+          "Program operations",
+          "Budgets, scheduling, logistics and cross-department coordination."
+        ]
+      ],
+      "projects": [
+        "mission-dashboard",
+        "compliance-workflow",
+        "community-board",
+        "nearnext"
+      ],
+      "projects_heading": "Selected <em>projects.</em>",
+      "close": "I would welcome a conversation about operations, data analysis and decision support."
+    },
+    {
+      "slug": "ai-product",
+      "name": "AI Enablement & Product Development",
+      "title": "AI Enablement & Product Development | Amanda Paccha",
+      "description": "Amanda Paccha: AI-assisted product development grounded in operational experience, with requirements, testing, privacy and human-approval controls, and experience training people on new systems.",
+      "image": "assets/community-opportunity-app.png",
+      "image_alt": "Community Opportunity Intelligence Board, a Streamlit app",
+      "h1": "AI-assisted product development, <em>grounded in operational need.</em>",
+      "lede": "Alongside my institutional career, I direct independent AI-assisted projects that turn real operational needs into working tools. I define the requirements, test and validate the results, and build in privacy and human-approval controls. My earlier roles add experience training people and writing guidance that helps them adopt new systems.",
+      "stats": [],
+      "experience": [
+        {
+          "time": "Oct 2025 – Present",
+          "org": "Independent projects",
+          "title": "AI-assisted product development",
+          "bullets": [
+            "Directed the AI-assisted development and deployment of NearNext, a scheduling and route-planning application integrating live mapping, street-grid walking-time calculations and appointment feasibility checks. Defined requirements, evaluated functionality, troubleshot issues and reviewed GitHub pull requests.",
+            "Conceived and set the product direction for Personal Automation HQ, an independent, AI-assisted workflow management and automation project: gathered requirements, set priorities, and established privacy, governance and human-approval controls.",
+            "Designed and directed AI-assisted builds of interactive decision dashboards on synthetic data, debugging the Python myself and publishing on GitHub Pages."
+          ]
+        },
+        {
+          "time": "Sep 2024 – Oct 2025",
+          "org": "Pratt Institute",
+          "title": "Risk Management Associate / Clery Coordinator",
+          "bullets": [
+            "Monitored regulatory developments across Title IX, Clery, privacy and artificial intelligence, assessed institutional implications, and communicated findings through written updates and direct discussions.",
+            "Developed training materials on total rewards and wellness, risk and safety, and workers' compensation incident reporting in partnership with HR."
+          ]
+        },
+        {
+          "time": "Jan 2023 – Nov 2023",
+          "org": "The Metropolitan Museum of Art",
+          "title": "Compensation Analyst",
+          "bullets": [
+            "Built salary and budget models and completed two major rounds of Workday sandbox testing for the annual merit and mass-promotion cycle, validating eligibility, budget and letter logic with HRIS, Payroll and Technology before production.",
+            "Trained employees and managers on job leveling and job structures."
+          ]
+        },
+        {
+          "time": "Mar 2024 – Aug 2024",
+          "org": "Maryknoll",
+          "title": "Advancement Manager",
+          "bullets": [
+            "Replaced decade-old documentation with 8–10 modernized procedures, including gift-processing guides and a multi-source data-integrity SOP, and trained each coordinator to use them."
+          ]
+        }
+      ],
+      "capabilities": [
+        [
+          "Product requirements",
+          "Translating an operational need into requirements and design direction."
+        ],
+        [
+          "Testing and validation",
+          "Checking AI-assisted output against real-world scenarios before release."
+        ],
+        [
+          "Privacy and governance",
+          "Privacy, governance and human-approval controls built in from the start."
+        ],
+        [
+          "Adoption and training",
+          "Training, documentation and guidance that help people use a system well."
+        ],
+        [
+          "Regulatory awareness",
+          "Monitoring AI and privacy developments and their institutional implications."
+        ]
+      ],
+      "projects": [
+        "nearnext",
+        "pahq",
+        "community-board"
+      ],
+      "projects_heading": "Selected <em>projects.</em>",
+      "close": "I would welcome a conversation about AI enablement, implementation and product operations."
+    }
+  ]
+}
